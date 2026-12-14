@@ -6,11 +6,11 @@ device.
 
 ## Download
 
-[Download HakiosRamBoot.exe](https://github.com/atmahasan/hakios-ramboot-windows/raw/refs/heads/main/HakiosRamBoot.exe)
+[Download the standalone Windows app](https://github.com/atmahasan/hakios-ramboot-windows/raw/refs/heads/main/HakiosRamBoot-standalone.zip)
 
-Requires Windows and the .NET 10 Desktop Runtime, Android Platform-Tools
-(`fastboot.exe`), an unlocked bootloader, and an image built for the exact
-device.
+Extract the ZIP and run `HakiosRamBoot.exe`. The app includes the .NET runtime.
+You still need Android Platform-Tools (`fastboot.exe`), an unlocked bootloader,
+and an image built for the exact device.
 
 ## POCO F5 status
 
